@@ -8,3 +8,5 @@
 .jogo:focus-visible{outline:3px solid #173e35;outline-offset:4px}
 @media(max-width:700px){.jogo-texto{left:24px;right:24px;bottom:26px}.jogo strong{font-size:38px}}
 .footer-links{flex-wrap:wrap}
+.mais-carrin{margin:22px 0 0;font-size:17px}
+.mais-carrin a{display:inline-block;padding:8px 0;color:#173e35;font-weight:700;text-decoration:underline;text-underline-offset:4px}
