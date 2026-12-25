@@ -1,0 +1,63 @@
+@font-face{font-family:Saira;src:url(fonts/saira-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Saira;src:url(fonts/saira-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Saira;src:url(fonts/saira-800.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{color-scheme:dark;--fundo:#160d0d;--texto:#fff4e8;--suave:#d9c3b4;--sol:#ffb066;--linha:#4a2f28;--lado:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font:500 1.125rem/1.6 Saira,"Roboto Condensed",sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--sol);text-underline-offset:.2em}
+a:hover{color:var(--texto)}
+a:focus-visible{outline:2px solid var(--sol);outline-offset:4px}
+h1,h2,h3{line-height:1.05;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(2rem,4.5vw,3.25rem)}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px var(--lado)}
+.topo a{color:var(--texto);text-decoration:none;font-weight:700;padding:8px 0}
+.topo a:hover{color:var(--sol)}
+/* Abertura */
+.capa{position:relative;min-height:min(100svh,900px);display:flex;flex-direction:column;justify-content:space-between;isolation:isolate}
+.capa picture{position:absolute;inset:0;z-index:-1}
+.capa picture img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.capa picture::after{content:"";position:absolute;inset:0;background:linear-gradient(#160d0d99,#160d0d00 18%,#160d0d00 42%,#160d0dcc 78%,var(--fundo))}
+.capa .fala{padding:46svh var(--lado) 48px}
+.capa h1{font-weight:800;font-size:clamp(4.25rem,13vw,10rem);line-height:.86;letter-spacing:-.01em}
+.capa p{max-width:34em;margin-top:22px;font-size:clamp(1.125rem,1.6vw,1.375rem);line-height:1.5}
+.capa .quando{margin-top:12px;color:var(--sol);font-weight:700}
+main section{padding:clamp(56px,8vw,112px) var(--lado) 0}
+.intro{max-width:36em;margin-top:16px;color:var(--suave)}
+/* Naves */
+.nave{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-top:clamp(36px,5vw,64px)}
+.nave h3{font-weight:800;font-size:clamp(2rem,3.6vw,3rem)}
+.nave strong{display:block;color:var(--sol);font-weight:700;margin:6px 0 12px}
+.nave p{color:var(--suave)}
+/* Armas */
+.armas{list-style:none;padding:0;margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(24px,4vw,56px)}
+.armas li{display:grid;grid-template-columns:44px 1fr;gap:18px;align-items:start;padding:20px 0;border-top:1px solid var(--linha)}
+.armas svg{width:44px;height:44px}
+.armas b{display:block;font-weight:700;font-size:1.25rem;line-height:1.3}
+.armas span{color:var(--suave)}
+/* Chefões */
+.chefes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.5vw,32px);margin-top:36px}
+.chefes figcaption{margin-top:14px;color:var(--suave)}
+.chefes b{display:block;color:var(--texto);font-weight:700;font-size:1.5rem;line-height:1.3}
+/* Ficha */
+.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(24px,4vw,56px);margin-top:36px}
+.ficha div{padding:16px 0;border-top:1px solid var(--linha)}
+.ficha dt{color:var(--suave)}
+.ficha dd{margin:0;font-weight:700;font-size:1.25rem;line-height:1.4}
+footer{margin-top:clamp(64px,9vw,120px);padding:32px var(--lado) 48px;border-top:1px solid var(--linha);color:var(--suave);display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 28px}
+footer a{padding:6px 0}
+/* Página de texto */
+.texto{max-width:46rem;margin:0 auto;padding:40px 20px 0}
+.texto h1{font-weight:800;font-size:clamp(2.25rem,6vw,3.5rem)}
+.texto .data{margin-top:14px;color:var(--suave)}
+.texto h2{font-size:1.5rem;font-weight:700;margin:44px 0 10px}
+.texto p+p,.texto ul,.texto ul+p{margin-top:12px}
+.texto li{margin-top:6px}
+.texto .resumo{margin-top:28px;font-size:1.3125rem;line-height:1.5}
+@media(max-width:760px){
+  .nave,.chefes{grid-template-columns:1fr}
+  .nave img,.chefes img{width:calc(100% + 2*var(--lado));max-width:none;margin-inline:calc(-1*var(--lado))}
+  .chefes{gap:36px}
+}
