@@ -10,8 +10,10 @@
 .footer-links{flex-wrap:wrap}
 .mais-carrin{margin:22px 0 0;font-size:17px}
 .mais-carrin a{display:inline-block;padding:8px 0;color:#173e35;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-.product-copy [data-dialog]{margin-right:12px}
-.product-copy .baixar-carrin{margin-top:12px}
+.product-copy [data-dialog]{margin-right:16px}
+.selo-play{display:inline-block;vertical-align:middle}
+.selo-play img{display:block;width:182px;height:auto}
+.selo-play:focus-visible{outline:3px solid #7a963e;outline-offset:2px}
 .jogo-card{margin-top:44px}
 .jogo-card .carrin-brand img{border-radius:8px}
 .jogo-telas{position:relative;display:grid;gap:26px;width:min(460px,100%)}

@@ -23,9 +23,9 @@ h3,dt{font-size:22px;font-weight:700;line-height:1.3;color:var(--verde)}
 .fala .marca{display:flex;align-items:center;gap:14px;font-size:30px;font-weight:800;letter-spacing:-.03em;margin:0 0 28px}
 .marca img{border-radius:15px}
 .fala .quando{font-weight:700;color:var(--verde)}
-.fala .quando{margin-top:14px;font-size:16px}
-.baixar{display:inline-block;background:var(--verde);color:#fff;font-weight:700;font-size:20px;line-height:1.3;text-decoration:none;padding:16px 28px;border-radius:14px}
-.baixar:hover{background:#0f3b32}
+.fala .quando{margin-top:6px;font-size:16px}
+.selo a{display:inline-block}
+.selo img{width:226px}
 .tela{position:relative;z-index:1;width:var(--tela);border-radius:26px 26px 0 0}
 .faixa{position:absolute;left:0;right:0;bottom:0;height:calc(var(--tela)*.2);background:#154d40;color:#fff;display:flex;align-items:center}
 .faixa p{font-size:22px;font-weight:600}
