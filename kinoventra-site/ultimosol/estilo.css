@@ -1,16 +1,15 @@
-@font-face{font-family:Saira;src:url(fonts/saira-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Saira;src:url(fonts/saira-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Figtree;src:url(../carrin/fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:Saira;src:url(fonts/saira-800.woff2) format("woff2");font-weight:800;font-display:swap}
 :root{color-scheme:light;--fundo:#f7f8f2;--texto:#263d35;--suave:#56675c;--verde:#154d41;--linha:#d3dac6;--lado:clamp(20px,5vw,72px)}
 *{box-sizing:border-box;margin:0}
 html{-webkit-text-size-adjust:100%}
-body{background:var(--fundo);color:var(--texto);font:500 1.125rem/1.6 Saira,"Roboto Condensed",sans-serif}
+body{background:var(--fundo);color:var(--texto);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif}
 img{display:block;max-width:100%;height:auto}
 a{color:var(--verde);text-underline-offset:.2em}
 a:hover{color:var(--texto)}
 a:focus-visible{outline:3px solid #cd834c;outline-offset:4px}
 h1,h2,h3{color:var(--verde);line-height:1.05;text-wrap:balance}
-h2{font-weight:800;font-size:clamp(2rem,4.5vw,3.25rem)}
+h2{font-weight:700;letter-spacing:-.025em;font-size:clamp(1.875rem,3.6vw,2.75rem)}
 .topo{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px var(--lado)}
 .topo a{color:var(--verde);text-decoration:none;font-weight:700;padding:8px 0}
 .topo a:hover{text-decoration:underline}
@@ -23,14 +22,14 @@ h2{font-weight:800;font-size:clamp(2rem,4.5vw,3.25rem)}
 .capa .topo a{color:#fff4e8}
 .capa .topo a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
 .capa .fala{grid-area:2/1;padding:clamp(32px,4vw,56px) var(--lado) 0}
-.capa h1{font-weight:800;font-size:clamp(3.75rem,9vw,7.5rem);line-height:.9;letter-spacing:-.01em}
+.capa h1{font-family:Saira,"Roboto Condensed",sans-serif;font-weight:800;font-size:clamp(3.75rem,9vw,7.5rem);line-height:.9;letter-spacing:-.01em}
 .capa p{max-width:34em;margin-top:22px;font-size:clamp(1.125rem,1.6vw,1.375rem);line-height:1.5}
 .capa .quando{margin-top:12px;color:var(--verde);font-weight:700}
 main section{padding:clamp(56px,8vw,112px) var(--lado) 0}
 .intro{max-width:36em;margin-top:16px;color:var(--suave)}
 /* Naves */
 .nave{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-top:clamp(36px,5vw,64px)}
-.nave h3{font-weight:800;font-size:clamp(2rem,3.6vw,3rem)}
+.nave h3{font-weight:700;letter-spacing:-.025em;font-size:clamp(1.75rem,3vw,2.5rem)}
 .nave strong{display:block;color:var(--verde);font-weight:700;margin:6px 0 12px}
 .nave p{color:var(--suave)}
 /* Armas */
@@ -54,7 +53,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 28px}
 footer a{padding:6px 0}
 /* Página de texto */
 .texto{max-width:46rem;margin:0 auto;padding:40px 20px 0}
-.texto h1{font-weight:800;font-size:clamp(2.25rem,6vw,3.5rem)}
+.texto h1{font-weight:700;letter-spacing:-.03em;font-size:clamp(2rem,5vw,3.25rem)}
 .texto .data{margin-top:14px;color:var(--suave)}
 .texto h2{font-size:1.5rem;font-weight:700;margin:44px 0 10px}
 .texto p+p,.texto ul,.texto ul+p{margin-top:12px}
@@ -73,9 +72,9 @@ footer a{padding:6px 0}
 .linguas a[aria-current]{font-weight:700}
 .topo+.linguas{justify-content:flex-start;max-width:46rem;margin:0 auto;padding:12px 20px 0}
 .topo+.linguas a{padding:8px 0}
-:lang(ja) body,:lang(ja) h1{font-family:Saira,"Hiragino Sans","Noto Sans JP","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif}
+:lang(ja) body{font-family:Figtree,"Hiragino Sans","Noto Sans JP","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif}
 :lang(ja) body{line-break:strict}
 :lang(ja) :is(h1,h2,h3){word-break:auto-phrase}
 :lang(ja) .texto h1{font-size:clamp(1.75rem,5vw,3rem);line-height:1.25}
 :lang(ja) :is(h2,h3){line-height:1.25}
-@media(max-width:480px){.linguas{gap:0 14px;font-size:.9375rem}}
+@media(max-width:480px){.linguas{gap:0 11px;font-size:.8125rem}.capa .topo{gap:10px;font-size:.9375rem}}
