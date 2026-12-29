@@ -21,3 +21,5 @@
 .jogo-telas img+img{justify-self:end}
 .jogo-card .visual-tag{bottom:64px}
 @media(max-width:700px){.jogo-card .product-visual{min-height:470px}}
+.criar-app{border:1px solid #173e35;padding:17px 21px}
+.criar-app:hover{color:#fff}
