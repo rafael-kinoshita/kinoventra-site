@@ -23,3 +23,11 @@ projectForm.addEventListener('submit', event => {
 projectForm.addEventListener('input', event => {
   if (event.target.setCustomValidity) event.target.setCustomValidity('');
 });
+
+let ideiaPronta = '';
+document.querySelectorAll('[data-ideia]').forEach(link => link.addEventListener('click', () => {
+  const campo = projectForm.elements.idea;
+  if (campo.value.trim() && campo.value !== ideiaPronta) return;
+  campo.value = ideiaPronta = link.dataset.ideia;
+  campo.setCustomValidity('');
+}));
